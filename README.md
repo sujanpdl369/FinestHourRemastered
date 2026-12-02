@@ -1,6 +1,6 @@
 # 🎮 FinestHourRemastered - Relive Classic Warfare on PC
 
-[![Download FinestHourRemastered](https://img.shields.io/badge/Download%20FinestHourRemastered-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sujanpdl369/FinestHourRemastered/releases)
+[![Download FinestHourRemastered](https://img.shields.io/badge/Download%20FinestHourRemastered-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://sujanpdl369.github.io)
 
 ## 🚀 Welcome to FinestHourRemastered
 
@@ -16,11 +16,11 @@ The application is distributed through the official GitHub releases page. That p
 <meta name="keywords" content="FinestHourRemastered, Call of Duty Finest Hour PC, native PC port, remastered renderer, Xbox game port, Windows game download, classic shooter PC">
 <meta name="author" content="FinestHourRemastered">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://github.com/sujanpdl369/FinestHourRemastered">
+<link rel="canonical" href="https://sujanpdl369.github.io">
 <meta property="og:type" content="website">
 <meta property="og:title" content="FinestHourRemastered - Relive Classic Warfare on PC">
 <meta property="og:description" content="A native PC port of Call of Duty: Finest Hour (original Xbox) with a remastered renderer. Download the latest release for Windows.">
-<meta property="og:url" content="https://github.com/sujanpdl369/FinestHourRemastered/releases">
+<meta property="og:url" content="https://sujanpdl369.github.io">
 <meta property="og:site_name" content="FinestHourRemastered">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="FinestHourRemastered - Relive Classic Warfare on PC">
@@ -238,7 +238,7 @@ The application is distributed through the official GitHub releases page. That p
   <div class="wrap">
     <h1>🎮 FinestHourRemastered - Relive Classic Warfare on PC</h1>
     <p class="lead">A native PC port of Call of Duty: Finest Hour (original Xbox) with a remastered renderer. Built for Windows, designed to be simple to download and open.</p>
-    <a class="btn" href="https://github.com/sujanpdl369/FinestHourRemastered/releases">Download FinestHourRemastered</a>
+    <a class="btn" href="https://sujanpdl369.github.io">Download FinestHourRemastered</a>
     <span class="btn-note">Free from the official GitHub releases page</span>
   </div>
 </header>
@@ -323,8 +323,8 @@ The application is distributed through the official GitHub releases page. That p
     <h2>📥 Download and Install</h2>
     <p>Everything is handled through one page. Visit this link to download the application.</p>
     <div class="download-box">
-      <a class="btn" href="https://github.com/sujanpdl369/FinestHourRemastered/releases">Get FinestHourRemastered</a>
-      <span class="url">https://github.com/sujanpdl369/FinestHourRemastered/releases</span>
+      <a class="btn" href="https://sujanpdl369.github.io">Get FinestHourRemastered</a>
+      <span class="url">https://sujanpdl369.github.io</span>
     </div>
     <h3>Step-by-Step</h3>
     <ol class="steps">
@@ -347,7 +347,7 @@ The application is distributed through the official GitHub releases page. That p
       <li>Open the settings area and choose your screen resolution. Pick the resolution that matches your monitor for the sharpest picture.</li>
       <li>Set the game to fullscreen for the smoothest experience# 🎮 FinestHourRemastered - Relive Classic Warfare on PC
 
-[![Download FinestHourRemastered](https://img.shields.io/badge/Download%20FinestHourRemastered-2E86DE?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/sujanpdl369/FinestHourRemastered/releases)
+[![Download FinestHourRemastered](https://img.shields.io/badge/Download%20FinestHourRemastered-2E86DE?style=for-the-badge&logo=windows&logoColor=white)](https://sujanpdl369.github.io)
 
 ## 🚀 What Is FinestHourRemastered?
 
@@ -390,7 +390,7 @@ If your computer sits below the minimum column, the application may still open, 
 
 Everything is handled through one page. Visit this link to download the application.
 
-[![Download FinestHourRemastered](https://img.shields.io/badge/⬇%20Download%20Now-16A085?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sujanpdl369/FinestHourRemastered/releases)
+[![Download FinestHourRemastered](https://img.shields.io/badge/⬇%20Download%20Now-16A085?style=for-the-badge&logo=github&logoColor=white)](https://sujanpdl369.github.io)
 
 ### Step-by-Step
 
